@@ -1,0 +1,55 @@
+[
+  {
+    "id": "scholarship",
+    "name": "Scholarship application",
+    "description": "Typical documents for a need or merit scholarship. Confirm against the scholarship's own notice.",
+    "items": [
+      { "key": "marksheet", "label": "Latest marksheet", "docTypes": ["marksheet"], "profile": "pdf-200kb" },
+      { "key": "income", "label": "Income certificate", "docTypes": ["income_certificate"], "profile": "pdf-200kb" },
+      { "key": "category", "label": "Category certificate", "docTypes": ["category_certificate"], "profile": "pdf-200kb" },
+      { "key": "bonafide", "label": "Bonafide certificate", "docTypes": ["bonafide"], "profile": "pdf-200kb" },
+      { "key": "identity", "label": "Identity proof", "docTypes": ["identity_proof"], "profile": "pdf-200kb" },
+      { "key": "bank", "label": "Bank passbook", "docTypes": ["bank_passbook"], "profile": "pdf-200kb" },
+      { "key": "photo", "label": "Passport photo", "docTypes": ["photo"], "profile": "photo-50kb" },
+      { "key": "signature", "label": "Signature", "docTypes": ["signature"], "profile": "signature-30kb" }
+    ]
+  },
+  {
+    "id": "internship",
+    "name": "Internship application",
+    "description": "Documents commonly requested by internship portals.",
+    "items": [
+      { "key": "resume", "label": "Resume", "docTypes": ["resume"], "profile": "pdf-500kb" },
+      { "key": "marksheet", "label": "Latest marksheet", "docTypes": ["marksheet"], "profile": "pdf-500kb" },
+      { "key": "bonafide", "label": "Bonafide or college letter", "docTypes": ["bonafide"], "profile": "pdf-500kb" },
+      { "key": "identity", "label": "Identity proof", "docTypes": ["identity_proof"], "profile": "pdf-500kb" },
+      { "key": "photo", "label": "Photo", "docTypes": ["photo"], "profile": "photo-50kb" }
+    ]
+  },
+  {
+    "id": "pg-admission",
+    "name": "Postgraduate admission",
+    "description": "Documents commonly requested for masters admissions.",
+    "items": [
+      { "key": "degree", "label": "Degree certificate or provisional", "docTypes": ["degree_certificate"], "profile": "pdf-500kb" },
+      { "key": "marksheet", "label": "Marksheets", "docTypes": ["marksheet"], "profile": "pdf-500kb" },
+      { "key": "transfer", "label": "Transfer or migration certificate", "docTypes": ["transfer_certificate"], "profile": "pdf-500kb" },
+      { "key": "category", "label": "Category certificate", "docTypes": ["category_certificate"], "profile": "pdf-500kb" },
+      { "key": "domicile", "label": "Domicile certificate", "docTypes": ["domicile_certificate"], "profile": "pdf-500kb" },
+      { "key": "identity", "label": "Identity proof", "docTypes": ["identity_proof"], "profile": "pdf-500kb" },
+      { "key": "photo", "label": "Photo", "docTypes": ["photo"], "profile": "photo-50kb" },
+      { "key": "signature", "label": "Signature", "docTypes": ["signature"], "profile": "signature-30kb" }
+    ]
+  },
+  {
+    "id": "placement",
+    "name": "Campus placement",
+    "description": "Documents a placement cell usually collects.",
+    "items": [
+      { "key": "resume", "label": "Resume", "docTypes": ["resume"], "profile": "pdf-500kb" },
+      { "key": "marksheet", "label": "Marksheets", "docTypes": ["marksheet"], "profile": "pdf-1mb" },
+      { "key": "identity", "label": "Identity proof", "docTypes": ["identity_proof"], "profile": "pdf-500kb" },
+      { "key": "photo", "label": "Photo", "docTypes": ["photo"], "profile": "photo-50kb" }
+    ]
+  }
+]

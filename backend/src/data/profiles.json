@@ -1,0 +1,8 @@
+{
+  "original": { "label": "Original file", "kind": "original" },
+  "pdf-200kb": { "label": "PDF up to 200 KB", "kind": "pdf", "maxKB": 200 },
+  "pdf-500kb": { "label": "PDF up to 500 KB", "kind": "pdf", "maxKB": 500 },
+  "pdf-1mb": { "label": "PDF up to 1 MB", "kind": "pdf", "maxKB": 1000 },
+  "photo-50kb": { "label": "Photo 200 x 230 px, up to 50 KB", "kind": "jpeg", "maxKB": 50, "width": 200, "height": 230 },
+  "signature-30kb": { "label": "Signature 140 x 60 px, up to 30 KB", "kind": "jpeg", "maxKB": 30, "width": 140, "height": 60 }
+}
